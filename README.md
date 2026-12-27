@@ -1,4 +1,6 @@
-# Dashboard 
+# Dashboard-
+
+**Last Updated:** 2026-12-18
 
 Static front-end project. The primary entry point in this repository is `index.html`.
 
